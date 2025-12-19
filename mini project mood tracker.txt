@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="message">
+        Click a mood to see a message 🙂
+    </div>
+
+    <div class="box">
+        <h1>Mood Tracker</h1>
+
+        <button onclick="showMood('happy')">😊 Happy</button>
+        <button onclick="showMood('sad')">😢 Sad</button>
+        <button onclick="showMood('angry')">😠 Angry</button>
+        <button onclick="showMood('calm')">😌 Calm</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial;
+    background-color: #eef2f3;
+    margin: 0;
+    text-align: center;
+}
+
+#message {
+    background-color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px gray;
+}
+
+.box {
+    margin-top: 50px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+function showMood(mood) {
+    var msg = document.getElementById("message");
+
+    if (mood === "happy") {
+        msg.innerHTML = "Great! Keep smiling 😊";
+    } 
+    else if (mood === "sad") {
+        msg.innerHTML = "It's okay to feel sad. Stay strong 💙";
+    } 
+    else if (mood === "angry") {
+        msg.innerHTML = "Take a deep breath. Calm down 😌";
+    } 
+    else if (mood === "calm") {
+        msg.innerHTML = "Peaceful minds create happy lives 🌿";
+    }
+}
